@@ -1,0 +1,7 @@
+streamlit
+PyMuPDF==1.23.22
+chromadb
+openai
+python-dotenv
+
+
